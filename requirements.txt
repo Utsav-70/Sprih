@@ -1,0 +1,14 @@
+# Core dependencies for PDF processing and AI integration
+google-generativeai
+google-api-core
+pypdfium2
+requests
+Pillow
+
+# Additional dependencies
+pathlib
+urllib3
+certifi
+
+
+
